@@ -4,6 +4,69 @@
   "signals": [
     {"id": "ZOE_ODO_CLU", "path": "Trips", "fmt": { "len": 24, "max": 16777215, "unit": "kilometers" }, "name": "Odometer", "suggestedMetric": "odometer"}
   ]},
+{ "hdr": "743", "rax": "763", "dbg": true, "cmd": {"22": "0104"}, "freq": 30,
+  "signals": [
+    {"id": "ZOE_E_DIST_UNITS", "path": "Trips", "fmt": {"bix": 7, "len": 1, "max": 1, "unit": "offon" }, "name": "Distance units"}
+  ]},
+{ "hdr": "743", "rax": "763", "dbg": true, "cmd": {"22": "0106"}, "freq": 1,
+  "signals": [
+    {"id": "ZOE_E_ADAC_DISPLAY_TYPE", "path": "Engine", "fmt": {"bix": 6, "len": 2, "max": 3, "unit": "scalar" }, "name": "Trip computer display type"}
+  ]},
+{ "hdr": "743", "rax": "763", "dbg": true, "cmd": {"22": "0201"}, "freq": 1,
+  "signals": [
+    {"id": "ZOE_E_OIL_CHANGE_INTERVAL_KM", "path": "Engine", "fmt": { "len": 16, "max": 40720, "mul": 64, "div": 103, "unit": "miles" }, "name": "Oil change interval in km"}
+  ]},
+{ "hdr": "743", "rax": "763", "dbg": true, "cmd": {"22": "0202"}, "freq": 1,
+  "signals": [
+    {"id": "ZOE_E_OIL_CHANGE_FREQUENCY", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "unknown" }, "name": "Oil change frequency in days"}
+  ]},
+{ "hdr": "743", "rax": "763", "din": "C0", "dbg": true, "cmd": {"22": "2006"}, "freq": 5,
+  "signals": [
+    {"id": "ZOE_BAT_V", "path": "Battery", "fmt": { "len": 16, "max": 6553, "div": 10, "unit": "volts" }, "name": "Battery voltage"}
+  ]},
+{ "hdr": "744", "rax": "764", "fcm1": true, "dbg": true, "cmd": {"21": "04"}, "freq": 1,
+  "signals": [
+    {"id": "ZOE_HEATING_RESISTOR", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Heating resistor type"}
+  ]},
+{ "hdr": "744", "rax": "764", "fcm1": true, "dbg": true, "cmd": {"21": "0B"}, "freq": 1,
+  "signals": [
+    {"id": "ZOE_TOXICITY_SENS", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Toxicity sensor"}
+  ]},
+{ "hdr": "744", "rax": "764", "fcm1": true, "dbg": true, "cmd": {"21": "21"}, "freq": 5,
+  "signals": [
+    {"id": "ZOE_EVAPORATOR_T",         "path": "Engine",   "fmt": {            "len": 16, "max": 65535, "unit": "celsius" }, "name": "Evaporator temperature"},
+    {"id": "ZOE_HUMIDITY",             "path": "Engine",   "fmt": {"bix": 16,  "len": 16, "max": 65535, "unit": "percent" }, "name": "Humidity"},
+    {"id": "ZOE_PASS_COMPARTMENT_FAN", "path": "Engine",   "fmt": {"bix": 80,  "len": 8,  "max": 255,   "unit": "percent" }, "name": "Pass. compartment fan PWM value"},
+    {"id": "ZOE_T_COOLING_SYSTEM",     "path": "Battery",  "fmt": {"bix": 128, "len": 16, "max": 65535, "unit": "celsius" }, "name": "Temperature. cooling system traction battery"},
+    {"id": "ZOE_FAN_SPD",              "path": "Movement", "fmt": {"bix": 144, "len": 8,  "max": 255,   "unit": "percent" }, "name": "Fan speed"}
+  ]},
+{ "hdr": "744", "rax": "764", "fcm1": true, "dbg": true, "cmd": {"21": "27"}, "freq": 1,
+  "signals": [
+    {"id": "ZOE_FOOT_DISTRIBUTION",   "path": "Engine", "fmt": {           "len": 8, "max": 255, "unit": "percent" }, "name": "Foot distribution motor set point"},
+    {"id": "ZOE_RECIRCULATION_MOTOR", "path": "Engine", "fmt": {"bix": 24, "len": 8, "max": 255, "unit": "percent" }, "name": "Recirculation motor set point"},
+    {"id": "ZOE_FOOTWELL_VENT",       "path": "Engine", "fmt": {"bix": 48, "len": 8, "max": 255, "unit": "percent" }, "name": "Foot well and vent distribution flap position"},
+    {"id": "ZOE_RECYCLING_FLAP_POS",  "path": "Engine", "fmt": {"bix": 72, "len": 8, "max": 255, "unit": "percent" }, "name": "Recycling flap position"}
+  ]},
+{ "hdr": "744", "rax": "764", "fcm1": true, "dbg": true, "cmd": {"21": "43"}, "freq": 5,
+  "signals": [
+    {"id": "ZOE_CLIMATE_CTRL_POWER", "path": "Engine", "fmt": {"bix": 72,  "len": 8,  "max": 255,   "unit": "watts"   }, "name": "Climate control power consumed"},
+    {"id": "ZOE_EXTERNAL_T_744",     "path": "Engine", "fmt": {"bix": 88,  "len": 16, "max": 65535, "unit": "celsius" }, "name": "External temperature"},
+    {"id": "ZOE_REFRIGERANT_P_744",  "path": "Engine", "fmt": {"bix": 112, "len": 16, "max": 65535, "unit": "bars"    }, "name": "Refrigerant pressure"},
+    {"id": "ZOE_SUNSHINE",           "path": "Engine", "fmt": {"bix": 160, "len": 16, "max": 65535, "unit": "scalar"  }, "name": "Sunshine"}
+  ]},
+{ "hdr": "744", "rax": "764", "fcm1": true, "dbg": true, "cmd": {"21": "44"}, "freq": 1,
+  "signals": [
+    {"id": "ZOE_AC_MODE", "path": "Engine", "fmt": {"bix": 40, "len": 16, "max": 65535, "unit": "scalar" }, "name": "Air conditioning mode"}
+  ]},
+{ "hdr": "744", "rax": "764", "fcm1": true, "dbg": true, "cmd": {"21": "67"}, "freq": 5,
+  "signals": [
+    {"id": "ZOE_COMP_SPD_REFERENCE",  "path": "Movement", "fmt": {"bix": 8,  "len": 16, "max": 65535, "unit": "rpm"     }, "name": "Compressor speed reference"},
+    {"id": "ZOE_REFRIGERANT_INLET_T", "path": "Engine",   "fmt": {"bix": 24, "len": 16, "max": 65535, "unit": "celsius" }, "name": "Refrigerant inlet temperature"}
+  ]},
+{ "hdr": "744", "rax": "764", "fcm1": true, "dbg": true, "cmd": {"21": "68"}, "freq": 1,
+  "signals": [
+    {"id": "ZOE_REFRIGERANT_CIRCUIT_2", "path": "Engine", "fmt": {"bix": 32, "len": 8, "max": 255, "unit": "scalar" }, "name": "Refrigerant circuit 2-way solenoid valve"}
+  ]},
 { "hdr": "744", "rax": "764", "cmd": {"22": "4009"}, "freq": 10, "dbgfilter": { "to": 2020, "from": 2022 },
   "signals": [
     {"id": "ZOE_CABIN_T", "path": "Climate", "fmt": { "len": 16, "max": 3236.7, "min": -3316.8, "div": 10, "add": -40, "sign": true, "unit": "celsius" }, "name": "Cabin temperature"}
@@ -66,6 +129,40 @@
 { "hdr": "744", "rax": "764", "cmd": {"22": "4436"}, "freq": 5, "dbgfilter": { "to": 2020, "from": 2022 },
   "signals": [
     {"id": "ZOE_COMP_PWR", "path": "Climate", "fmt": { "len": 16, "max": 16383.75, "div": 4, "unit": "watts" }, "name": "A/C compressor power"}
+  ]},
+{ "hdr": "745", "rax": "765", "fcm1": true, "din": "C0", "dbg": true, "cmd": {"21": "10"}, "freq": 5,
+  "signals": [
+    {"id": "ZOE_AFTER_IGN_PRESENT",    "path": "Engine",   "fmt": {            "len": 1,  "max": 1,                            "unit": "offon"             }, "name": "+ after ignition present"},
+    {"id": "ZOE_HAZARD_WARN_LIGHTS",   "path": "Engine",   "fmt": {"bix": 1,   "len": 1,  "max": 1,                            "unit": "offon"             }, "name": "Hazard warning lights button"},
+    {"id": "ZOE_RIGHT_INDICATOR_REQ",  "path": "Engine",   "fmt": {"bix": 2,   "len": 1,  "max": 1,                            "unit": "offon"             }, "name": "Right indicator request"},
+    {"id": "ZOE_LEFT_INDICATOR_REQ",   "path": "Engine",   "fmt": {"bix": 3,   "len": 1,  "max": 1,                            "unit": "offon"             }, "name": "Left indicator request"},
+    {"id": "ZOE_DRIVER_S_DOOR",        "path": "Doors",    "fmt": {"bix": 6,   "len": 1,  "max": 1,                            "unit": "offon"             }, "name": "Driver's door"},
+    {"id": "ZOE_PASSENGER_S_DOOR",     "path": "Doors",    "fmt": {"bix": 7,   "len": 1,  "max": 1,                            "unit": "offon"             }, "name": "Passenger's door"},
+    {"id": "ZOE_RR_DOOR_745",          "path": "Doors",    "fmt": {"bix": 8,   "len": 1,  "max": 1,                            "unit": "offon"             }, "name": "Rear right door"},
+    {"id": "ZOE_LEFT_HAND_REAR_DOOR",  "path": "Doors",    "fmt": {"bix": 9,   "len": 1,  "max": 1,                            "unit": "scalar"            }, "name": "Left hand rear door"},
+    {"id": "ZOE_TAILGATE_BOOT_LID",    "path": "Engine",   "fmt": {"bix": 10,  "len": 1,  "max": 1,                            "unit": "offon"             }, "name": "Tailgate / boot lid"},
+    {"id": "ZOE_CENTRAL_DOOR_LOCKING", "path": "Doors",    "fmt": {"bix": 11,  "len": 1,  "max": 1,                            "unit": "offon"             }, "name": "Central door locking button"},
+    {"id": "ZOE_WIPER_STALK_POS",      "path": "Engine",   "fmt": {"bix": 16,  "len": 8,  "max": 255,                          "unit": "scalar"            }, "name": "Wiper stalk position"},
+    {"id": "ZOE_WINDSCREEN_WIPER",     "path": "Engine",   "fmt": {"bix": 24,  "len": 8,  "max": 255,                          "unit": "scalar"            }, "name": "Windscreen wiper intermittent setting"},
+    {"id": "ZOE_VSS_745",              "path": "Movement", "fmt": {"bix": 32,  "len": 16, "max": 655,              "div": 100, "unit": "kilometersPerHour" }, "name": "Vehicle speed"},
+    {"id": "ZOE_REAR_WIPER_REQ",       "path": "Engine",   "fmt": {"bix": 51,  "len": 1,  "max": 1,                            "unit": "offon"             }, "name": "Rear wiper request"},
+    {"id": "ZOE_REAR_SCREEN_WIPER",    "path": "Engine",   "fmt": {"bix": 53,  "len": 1,  "max": 1,                            "unit": "offon"             }, "name": "Rear screen wiper parked position"},
+    {"id": "ZOE_ENG_OP_PHASE",         "path": "Engine",   "fmt": {"bix": 56,  "len": 8,  "max": 255,                          "unit": "scalar"            }, "name": "Engine operating phase"},
+    {"id": "ZOE_AUTOMATIC_LIGHTING",   "path": "Engine",   "fmt": {"bix": 75,  "len": 1,  "max": 1,                            "unit": "scalar"            }, "name": "Automatic lighting button"},
+    {"id": "ZOE_FRONT_FOG_LIGHTS_REQ", "path": "Engine",   "fmt": {"bix": 77,  "len": 1,  "max": 1,                            "unit": "offon"             }, "name": "Front fog lights request"},
+    {"id": "ZOE_REAR_FOG_LIGHTS_REQ",  "path": "Engine",   "fmt": {"bix": 78,  "len": 1,  "max": 1,                            "unit": "scalar"            }, "name": "Rear fog lights request"},
+    {"id": "ZOE_PASSENGER",            "path": "Engine",   "fmt": {"bix": 80,  "len": 1,  "max": 1,                            "unit": "offon"             }, "name": "Passenger compartment fan"},
+    {"id": "ZOE_AC_KEY",               "path": "Engine",   "fmt": {"bix": 81,  "len": 1,  "max": 1,                            "unit": "scalar"            }, "name": "Air conditioning key"},
+    {"id": "ZOE_BAT_V_12_V_745",       "path": "Battery",  "fmt": {"bix": 152, "len": 8,  "max": 19.89, "mul": 39, "div": 500, "unit": "volts"             }, "name": "Battery voltage, 12 V"},
+    {"id": "ZOE_BRAKE_PEDAL_POS",      "path": "Control",  "fmt": {"bix": 186, "len": 1,  "max": 1,                            "unit": "scalar"            }, "name": "Brake pedal position"},
+    {"id": "ZOE_HEADLIGHT_ON_REQ",     "path": "Engine",   "fmt": {"bix": 240, "len": 8,  "max": 255,                          "unit": "scalar"            }, "name": "Headlight on request by brightness sensor"}
+  ]},
+{ "hdr": "745", "rax": "765", "fcm1": true, "din": "C0", "dbg": true, "cmd": {"21": "13"}, "freq": 1,
+  "signals": [
+    {"id": "ZOE_BRIEF_PRESS_DOORS",    "path": "Engine", "fmt": {"bix": 32, "len": 8, "max": 255, "unit": "scalar" }, "name": "Brief press doors and boot close button"},
+    {"id": "ZOE_DEADLOCKING",          "path": "Engine", "fmt": {"bix": 80, "len": 8, "max": 255, "unit": "scalar" }, "name": "Deadlocking"},
+    {"id": "ZOE_SOURCE_NEXT_LAST",     "path": "Engine", "fmt": {"bix": 88, "len": 8, "max": 255, "unit": "scalar" }, "name": "Source of next-last door action"},
+    {"id": "ZOE_SOURCE_ACTION_BEFORE", "path": "Engine", "fmt": {"bix": 96, "len": 8, "max": 255, "unit": "scalar" }, "name": "Source of action before next-last action"}
   ]},
 { "hdr": "745", "rax": "765", "dbg": true, "cmd": {"22": "4109"}, "freq": 60,
   "signals": [
@@ -186,6 +283,28 @@
 { "hdr": "745", "rax": "765", "dbg": true, "cmd": {"22": "8004"}, "freq": 3,
   "signals": [
     {"id": "ZOE_LOCKED", "path": "Doors", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Vehicle locked"}
+  ]},
+{ "hdr": "74D", "rax": "76D", "fcm1": true, "din": "C0", "dbg": true, "cmd": {"21": "02"}, "freq": 1,
+  "signals": [
+    {"id": "ZOE_ENG_TYPE", "path": "Engine", "fmt": {"bix": 16, "len": 8, "max": 255, "unit": "scalar" }, "name": "Engine type"}
+  ]},
+{ "hdr": "74D", "rax": "76D", "fcm1": true, "din": "C0", "dbg": true, "cmd": {"21": "03"}, "freq": 1,
+  "signals": [
+    {"id": "ZOE_BAT_FAULT_FINDING", "path": "Battery", "fmt": {"bix": 24, "len": 8, "max": 107, "min": -20, "div": 2, "add": -20, "unit": "celsius" }, "name": "Battery fault finding"}
+  ]},
+{ "hdr": "74D", "rax": "76D", "fcm1": true, "din": "C0", "dbg": true, "cmd": {"21": "10"}, "freq": 5,
+  "signals": [
+    {"id": "ZOE_ALTERNATOR_CHG",       "path": "Battery",      "fmt": {            "len": 8, "max": 99.6,  "mul": 25, "div": 64, "unit": "percent" }, "name": "Alternator charge information"},
+    {"id": "ZOE_MANUAL_GEARBOX_GEAR",  "path": "Transmission", "fmt": {"bix": 8,   "len": 8, "max": 255,                         "unit": "scalar"  }, "name": "Manual gearbox gear lever position"},
+    {"id": "ZOE_FRONT_WIPER",          "path": "Engine",       "fmt": {"bix": 64,  "len": 8, "max": 255,                         "unit": "scalar"  }, "name": "Front wiper information"},
+    {"id": "ZOE_AC_COMP_74D",          "path": "Engine",       "fmt": {"bix": 72,  "len": 1, "max": 1,                           "unit": "scalar"  }, "name": "Air conditioning compressor"},
+    {"id": "ZOE_EMM_FRONT_WIPER",      "path": "Battery",      "fmt": {"bix": 78,  "len": 2, "max": 3,                           "unit": "scalar"  }, "name": "Front wiper protection, EMM"},
+    {"id": "ZOE_BAT_V_12_V_74D",       "path": "Battery",      "fmt": {"bix": 80,  "len": 8, "max": 15.93,            "div": 16, "unit": "volts"   }, "name": "Battery voltage, 12 V"},
+    {"id": "ZOE_OIL_P_SENS",           "path": "Engine",       "fmt": {"bix": 88,  "len": 1, "max": 1,                           "unit": "scalar"  }, "name": "Oil pressure sensor information"},
+    {"id": "ZOE_HEADLIGHT_WASHERS",    "path": "Engine",       "fmt": {"bix": 89,  "len": 1, "max": 1,                           "unit": "scalar"  }, "name": "Headlight washers"},
+    {"id": "ZOE_12_V_AFTER_IGN_RELAY", "path": "Engine",       "fmt": {"bix": 91,  "len": 1, "max": 1,                           "unit": "offon"   }, "name": "+ 12 v after ignition relay control"},
+    {"id": "ZOE_UCH_REQ_INJ_OR_UPC",   "path": "Engine",       "fmt": {"bix": 128, "len": 8, "max": 255,                         "unit": "scalar"  }, "name": "Request to injection or power switching unit, body control"},
+    {"id": "ZOE_ENG_FAN_HIGH_SPD",     "path": "Movement",     "fmt": {"bix": 320, "len": 8, "max": 255,                         "unit": "scalar"  }, "name": "Engine fan high speed relay control"}
   ]},
 { "hdr": "74D", "rax": "76D", "cmd": {"22": "6079"}, "freq": 10, "dbgfilter": { "to": 2020, "from": 2022 },
   "signals": [
