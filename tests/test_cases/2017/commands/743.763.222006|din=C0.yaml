@@ -1,0 +1,29 @@
+command_id: 743.763.222006|din=C0
+test_cases:
+- expected_values:
+    ZOE_BAT_V: 1265
+  response: 76305622006316A
+- expected_values:
+    ZOE_BAT_V: 1275
+  response: 7630562200631CE
+- expected_values:
+    ZOE_BAT_V: 1280
+  response: '763056220063200'
+- expected_values:
+    ZOE_BAT_V: 1355
+  response: 7630562200634EE
+- expected_values:
+    ZOE_BAT_V: 1360
+  response: '763056220063520'
+- expected_values:
+    ZOE_BAT_V: 1365
+  response: '763056220063552'
+- expected_values:
+    ZOE_BAT_V: 1370
+  response: '763056220063584'
+- expected_values:
+    ZOE_BAT_V: 1435
+  response: 76305622006380E
+- expected_values:
+    ZOE_BAT_V: 1450
+  response: 7630562200638A4

@@ -4,35 +4,35 @@
   "signals": [
     {"id": "ZOE_ODO_CLU", "path": "Trips", "fmt": { "len": 24, "max": 16777215, "unit": "kilometers" }, "name": "Odometer", "suggestedMetric": "odometer"}
   ]},
-{ "hdr": "743", "rax": "763", "dbg": true, "cmd": {"22": "0104"}, "freq": 30,
+{ "hdr": "743", "rax": "763", "cmd": {"22": "0104"}, "freq": 30, "dbgfilter": { "to": 2016, "from": 2018 },
   "signals": [
     {"id": "ZOE_E_DIST_UNITS", "path": "Trips", "fmt": {"bix": 7, "len": 1, "max": 1, "unit": "offon" }, "name": "Distance units"}
   ]},
-{ "hdr": "743", "rax": "763", "dbg": true, "cmd": {"22": "0106"}, "freq": 1,
+{ "hdr": "743", "rax": "763", "cmd": {"22": "0106"}, "freq": 1, "dbgfilter": { "to": 2016, "from": 2018 },
   "signals": [
     {"id": "ZOE_E_ADAC_DISPLAY_TYPE", "path": "Engine", "fmt": {"bix": 6, "len": 2, "max": 3, "unit": "scalar" }, "name": "Trip computer display type"}
   ]},
-{ "hdr": "743", "rax": "763", "dbg": true, "cmd": {"22": "0201"}, "freq": 1,
+{ "hdr": "743", "rax": "763", "cmd": {"22": "0201"}, "freq": 1, "dbgfilter": { "to": 2016, "from": 2018 },
   "signals": [
     {"id": "ZOE_E_OIL_CHANGE_INTERVAL_KM", "path": "Engine", "fmt": { "len": 16, "max": 40720, "mul": 64, "div": 103, "unit": "miles" }, "name": "Oil change interval in km"}
   ]},
-{ "hdr": "743", "rax": "763", "dbg": true, "cmd": {"22": "0202"}, "freq": 1,
+{ "hdr": "743", "rax": "763", "cmd": {"22": "0202"}, "freq": 1, "dbgfilter": { "to": 2016, "from": 2018 },
   "signals": [
     {"id": "ZOE_E_OIL_CHANGE_FREQUENCY", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "unknown" }, "name": "Oil change frequency in days"}
   ]},
-{ "hdr": "743", "rax": "763", "din": "C0", "dbg": true, "cmd": {"22": "2006"}, "freq": 5,
+{ "hdr": "743", "rax": "763", "din": "C0", "cmd": {"22": "2006"}, "freq": 5, "dbgfilter": { "to": 2016, "from": 2018 },
   "signals": [
     {"id": "ZOE_BAT_V", "path": "Battery", "fmt": { "len": 16, "max": 6553, "div": 10, "unit": "volts" }, "name": "Battery voltage"}
   ]},
-{ "hdr": "744", "rax": "764", "fcm1": true, "dbg": true, "cmd": {"21": "04"}, "freq": 1,
+{ "hdr": "744", "rax": "764", "fcm1": true, "cmd": {"21": "04"}, "freq": 1, "dbgfilter": { "to": 2016, "from": 2018 },
   "signals": [
     {"id": "ZOE_HEATING_RESISTOR", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Heating resistor type"}
   ]},
-{ "hdr": "744", "rax": "764", "fcm1": true, "dbg": true, "cmd": {"21": "0B"}, "freq": 1,
+{ "hdr": "744", "rax": "764", "fcm1": true, "cmd": {"21": "0B"}, "freq": 1, "dbgfilter": { "to": 2016, "from": 2018 },
   "signals": [
     {"id": "ZOE_TOXICITY_SENS", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Toxicity sensor"}
   ]},
-{ "hdr": "744", "rax": "764", "fcm1": true, "dbg": true, "cmd": {"21": "21"}, "freq": 5,
+{ "hdr": "744", "rax": "764", "fcm1": true, "cmd": {"21": "21"}, "freq": 5, "dbgfilter": { "to": 2016, "from": 2018 },
   "signals": [
     {"id": "ZOE_EVAPORATOR_T",         "path": "Engine",   "fmt": {            "len": 16, "max": 65535, "unit": "celsius" }, "name": "Evaporator temperature"},
     {"id": "ZOE_HUMIDITY",             "path": "Engine",   "fmt": {"bix": 16,  "len": 16, "max": 65535, "unit": "percent" }, "name": "Humidity"},
@@ -40,30 +40,30 @@
     {"id": "ZOE_T_COOLING_SYSTEM",     "path": "Battery",  "fmt": {"bix": 128, "len": 16, "max": 65535, "unit": "celsius" }, "name": "Temperature. cooling system traction battery"},
     {"id": "ZOE_FAN_SPD",              "path": "Movement", "fmt": {"bix": 144, "len": 8,  "max": 255,   "unit": "percent" }, "name": "Fan speed"}
   ]},
-{ "hdr": "744", "rax": "764", "fcm1": true, "dbg": true, "cmd": {"21": "27"}, "freq": 1,
+{ "hdr": "744", "rax": "764", "fcm1": true, "cmd": {"21": "27"}, "freq": 1, "dbgfilter": { "to": 2016, "from": 2018 },
   "signals": [
     {"id": "ZOE_FOOT_DISTRIBUTION",   "path": "Engine", "fmt": {           "len": 8, "max": 255, "unit": "percent" }, "name": "Foot distribution motor set point"},
     {"id": "ZOE_RECIRCULATION_MOTOR", "path": "Engine", "fmt": {"bix": 24, "len": 8, "max": 255, "unit": "percent" }, "name": "Recirculation motor set point"},
     {"id": "ZOE_FOOTWELL_VENT",       "path": "Engine", "fmt": {"bix": 48, "len": 8, "max": 255, "unit": "percent" }, "name": "Foot well and vent distribution flap position"},
     {"id": "ZOE_RECYCLING_FLAP_POS",  "path": "Engine", "fmt": {"bix": 72, "len": 8, "max": 255, "unit": "percent" }, "name": "Recycling flap position"}
   ]},
-{ "hdr": "744", "rax": "764", "fcm1": true, "dbg": true, "cmd": {"21": "43"}, "freq": 5,
+{ "hdr": "744", "rax": "764", "fcm1": true, "cmd": {"21": "43"}, "freq": 5, "dbgfilter": { "to": 2016, "from": 2018 },
   "signals": [
     {"id": "ZOE_CLIMATE_CTRL_POWER", "path": "Engine", "fmt": {"bix": 72,  "len": 8,  "max": 255,   "unit": "watts"   }, "name": "Climate control power consumed"},
     {"id": "ZOE_EXTERNAL_T_744",     "path": "Engine", "fmt": {"bix": 88,  "len": 16, "max": 65535, "unit": "celsius" }, "name": "External temperature"},
     {"id": "ZOE_REFRIGERANT_P_744",  "path": "Engine", "fmt": {"bix": 112, "len": 16, "max": 65535, "unit": "bars"    }, "name": "Refrigerant pressure"},
     {"id": "ZOE_SUNSHINE",           "path": "Engine", "fmt": {"bix": 160, "len": 16, "max": 65535, "unit": "scalar"  }, "name": "Sunshine"}
   ]},
-{ "hdr": "744", "rax": "764", "fcm1": true, "dbg": true, "cmd": {"21": "44"}, "freq": 1,
+{ "hdr": "744", "rax": "764", "fcm1": true, "cmd": {"21": "44"}, "freq": 1, "dbgfilter": { "to": 2016, "from": 2018 },
   "signals": [
     {"id": "ZOE_AC_MODE", "path": "Engine", "fmt": {"bix": 40, "len": 16, "max": 65535, "unit": "scalar" }, "name": "Air conditioning mode"}
   ]},
-{ "hdr": "744", "rax": "764", "fcm1": true, "dbg": true, "cmd": {"21": "67"}, "freq": 5,
+{ "hdr": "744", "rax": "764", "fcm1": true, "cmd": {"21": "67"}, "freq": 5, "dbgfilter": { "to": 2016, "from": 2018 },
   "signals": [
     {"id": "ZOE_COMP_SPD_REFERENCE",  "path": "Movement", "fmt": {"bix": 8,  "len": 16, "max": 65535, "unit": "rpm"     }, "name": "Compressor speed reference"},
     {"id": "ZOE_REFRIGERANT_INLET_T", "path": "Engine",   "fmt": {"bix": 24, "len": 16, "max": 65535, "unit": "celsius" }, "name": "Refrigerant inlet temperature"}
   ]},
-{ "hdr": "744", "rax": "764", "fcm1": true, "dbg": true, "cmd": {"21": "68"}, "freq": 1,
+{ "hdr": "744", "rax": "764", "fcm1": true, "cmd": {"21": "68"}, "freq": 1, "dbgfilter": { "to": 2016, "from": 2018 },
   "signals": [
     {"id": "ZOE_REFRIGERANT_CIRCUIT_2", "path": "Engine", "fmt": {"bix": 32, "len": 8, "max": 255, "unit": "scalar" }, "name": "Refrigerant circuit 2-way solenoid valve"}
   ]},
@@ -130,7 +130,7 @@
   "signals": [
     {"id": "ZOE_COMP_PWR", "path": "Climate", "fmt": { "len": 16, "max": 16383.75, "div": 4, "unit": "watts" }, "name": "A/C compressor power"}
   ]},
-{ "hdr": "745", "rax": "765", "fcm1": true, "din": "C0", "dbg": true, "cmd": {"21": "10"}, "freq": 5,
+{ "hdr": "745", "rax": "765", "fcm1": true, "din": "C0", "cmd": {"21": "10"}, "freq": 5, "dbgfilter": { "to": 2016, "from": 2018 },
   "signals": [
     {"id": "ZOE_AFTER_IGN_PRESENT",    "path": "Engine",   "fmt": {            "len": 1,  "max": 1,                            "unit": "offon"             }, "name": "+ after ignition present"},
     {"id": "ZOE_HAZARD_WARN_LIGHTS",   "path": "Engine",   "fmt": {"bix": 1,   "len": 1,  "max": 1,                            "unit": "offon"             }, "name": "Hazard warning lights button"},
@@ -157,7 +157,7 @@
     {"id": "ZOE_BRAKE_PEDAL_POS",      "path": "Control",  "fmt": {"bix": 186, "len": 1,  "max": 1,                            "unit": "scalar"            }, "name": "Brake pedal position"},
     {"id": "ZOE_HEADLIGHT_ON_REQ",     "path": "Engine",   "fmt": {"bix": 240, "len": 8,  "max": 255,                          "unit": "scalar"            }, "name": "Headlight on request by brightness sensor"}
   ]},
-{ "hdr": "745", "rax": "765", "fcm1": true, "din": "C0", "dbg": true, "cmd": {"21": "13"}, "freq": 1,
+{ "hdr": "745", "rax": "765", "fcm1": true, "din": "C0", "cmd": {"21": "13"}, "freq": 1, "dbgfilter": { "to": 2016, "from": 2018 },
   "signals": [
     {"id": "ZOE_BRIEF_PRESS_DOORS",    "path": "Engine", "fmt": {"bix": 32, "len": 8, "max": 255, "unit": "scalar" }, "name": "Brief press doors and boot close button"},
     {"id": "ZOE_DEADLOCKING",          "path": "Engine", "fmt": {"bix": 80, "len": 8, "max": 255, "unit": "scalar" }, "name": "Deadlocking"},
@@ -284,15 +284,15 @@
   "signals": [
     {"id": "ZOE_LOCKED", "path": "Doors", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Vehicle locked"}
   ]},
-{ "hdr": "74D", "rax": "76D", "fcm1": true, "din": "C0", "dbg": true, "cmd": {"21": "02"}, "freq": 1,
+{ "hdr": "74D", "rax": "76D", "fcm1": true, "din": "C0", "cmd": {"21": "02"}, "freq": 1, "dbgfilter": { "to": 2016, "from": 2018 },
   "signals": [
     {"id": "ZOE_ENG_TYPE", "path": "Engine", "fmt": {"bix": 16, "len": 8, "max": 255, "unit": "scalar" }, "name": "Engine type"}
   ]},
-{ "hdr": "74D", "rax": "76D", "fcm1": true, "din": "C0", "dbg": true, "cmd": {"21": "03"}, "freq": 1,
+{ "hdr": "74D", "rax": "76D", "fcm1": true, "din": "C0", "cmd": {"21": "03"}, "freq": 1, "dbgfilter": { "to": 2016, "from": 2018 },
   "signals": [
     {"id": "ZOE_BAT_FAULT_FINDING", "path": "Battery", "fmt": {"bix": 24, "len": 8, "max": 107, "min": -20, "div": 2, "add": -20, "unit": "celsius" }, "name": "Battery fault finding"}
   ]},
-{ "hdr": "74D", "rax": "76D", "fcm1": true, "din": "C0", "dbg": true, "cmd": {"21": "10"}, "freq": 5,
+{ "hdr": "74D", "rax": "76D", "fcm1": true, "din": "C0", "cmd": {"21": "10"}, "freq": 5, "dbgfilter": { "to": 2016, "from": 2018 },
   "signals": [
     {"id": "ZOE_ALTERNATOR_CHG",       "path": "Battery",      "fmt": {            "len": 8, "max": 99.6,  "mul": 25, "div": 64, "unit": "percent" }, "name": "Alternator charge information"},
     {"id": "ZOE_MANUAL_GEARBOX_GEAR",  "path": "Transmission", "fmt": {"bix": 8,   "len": 8, "max": 255,                         "unit": "scalar"  }, "name": "Manual gearbox gear lever position"},
@@ -427,6 +427,10 @@
     {"id": "ZOE_CELL1_V95", "path": "Battery.Cells", "fmt": {"bix": 512, "len": 16, "max": 65.535, "div": 1000, "unit": "volts" }, "name": "Cell 95 voltage"},
     {"id": "ZOE_CELL1_V96", "path": "Battery.Cells", "fmt": {"bix": 528, "len": 16, "max": 65.535, "div": 1000, "unit": "volts" }, "name": "Cell 96 voltage"}
   ]},
+{ "hdr": "7E4", "rax": "7EC", "dbg": true, "cmd": {"22": "2001"}, "freq": 5,
+  "signals": [
+    {"id": "ZOE_RAW_7E4_2001", "path": "Battery", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 7E4 22 2001", "description": "Captured to learn this reply's layout. Candidate: high voltage battery temperature."}
+  ]},
 { "hdr": "7E4", "rax": "7EC", "cmd": {"22": "3203"}, "freq": 5, "dbgfilter": { "to": 2016, "from": 2018 },
   "signals": [
     {"id": "ZOE_HV_V_PEB", "path": "Battery", "fmt": { "len": 16, "max": 32767.5, "div": 2, "unit": "volts" }, "name": "High voltage battery voltage, power electronics"}
@@ -435,9 +439,21 @@
   "signals": [
     {"id": "ZOE_HV_A_PEB", "path": "Battery", "fmt": { "len": 16, "max": 8191.75, "min": -8192, "div": 4, "add": -8192, "unit": "amps" }, "name": "High voltage battery current, power electronics"}
   ]},
+{ "hdr": "7E4", "rax": "7EC", "dbg": true, "cmd": {"22": "3206"}, "freq": 3600,
+  "signals": [
+    {"id": "ZOE_RAW_7E4_3206", "path": "Battery", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 7E4 22 3206", "description": "Captured to learn this reply's layout. Candidate: high voltage battery state of health."}
+  ]},
+{ "hdr": "7E4", "rax": "7EC", "dbg": true, "cmd": {"22": "339D"}, "freq": 5,
+  "signals": [
+    {"id": "ZOE_RAW_7E4_339D", "path": "Battery", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 7E4 22 339D", "description": "Captured to learn this reply's layout. Candidate: charging plug connected."}
+  ]},
 { "hdr": "7E4", "rax": "7EC", "cmd": {"22": "33F6"}, "freq": 10, "dbgfilter": { "to": 2016, "from": 2018 },
   "signals": [
     {"id": "ZOE_INV_T_PEB", "path": "Drivetrain", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Inverter temperature, power electronics"}
+  ]},
+{ "hdr": "7E4", "rax": "7EC", "dbg": true, "cmd": {"22": "3451"}, "freq": 30,
+  "signals": [
+    {"id": "ZOE_RAW_7E4_3451", "path": "Battery", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 7E4 22 3451", "description": "Captured to learn this reply's layout. Candidate: driving range."}
   ]},
 { "hdr": "DADA", "rax": "DA", "dbg": true, "cmd": {"22": "2002"}, "freq": 10,
   "signals": [
