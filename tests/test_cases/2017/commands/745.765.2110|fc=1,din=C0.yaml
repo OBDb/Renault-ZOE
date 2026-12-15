@@ -1,0 +1,10 @@
+command_id: 745.765.2110|fc=1,din=C0
+test_cases:
+- expected_values:
+    ZOE_AFTER_IGN_PRESENT: 0
+    ZOE_DRIVER_S_DOOR: 0
+    ZOE_HAZARD_WARN_LIGHTS: 0
+    ZOE_LEFT_INDICATOR_REQ: 1
+    ZOE_PASSENGER_S_DOOR: 0
+    ZOE_RIGHT_INDICATOR_REQ: 0
+  response: '76503611014'
