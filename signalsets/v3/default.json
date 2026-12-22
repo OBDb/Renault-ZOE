@@ -427,7 +427,7 @@
     {"id": "ZOE_CELL1_V95", "path": "Battery.Cells", "fmt": {"bix": 512, "len": 16, "max": 65.535, "div": 1000, "unit": "volts" }, "name": "Cell 95 voltage"},
     {"id": "ZOE_CELL1_V96", "path": "Battery.Cells", "fmt": {"bix": 528, "len": 16, "max": 65.535, "div": 1000, "unit": "volts" }, "name": "Cell 96 voltage"}
   ]},
-{ "hdr": "7E4", "rax": "7EC", "dbg": true, "cmd": {"22": "2001"}, "freq": 5,
+{ "hdr": "7E4", "rax": "7EC", "cmd": {"22": "2001"}, "freq": 5, "dbgfilter": { "to": 2016, "from": 2018 },
   "signals": [
     {"id": "ZOE_RAW_7E4_2001", "path": "Battery", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 7E4 22 2001", "description": "Captured to learn this reply's layout. Candidate: high voltage battery temperature."}
   ]},
@@ -439,11 +439,11 @@
   "signals": [
     {"id": "ZOE_HV_A_PEB", "path": "Battery", "fmt": { "len": 16, "max": 8191.75, "min": -8192, "div": 4, "add": -8192, "unit": "amps" }, "name": "High voltage battery current, power electronics"}
   ]},
-{ "hdr": "7E4", "rax": "7EC", "dbg": true, "cmd": {"22": "3206"}, "freq": 3600,
+{ "hdr": "7E4", "rax": "7EC", "cmd": {"22": "3206"}, "freq": 3600, "dbgfilter": { "to": 2016, "from": 2018 },
   "signals": [
     {"id": "ZOE_RAW_7E4_3206", "path": "Battery", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 7E4 22 3206", "description": "Captured to learn this reply's layout. Candidate: high voltage battery state of health."}
   ]},
-{ "hdr": "7E4", "rax": "7EC", "dbg": true, "cmd": {"22": "339D"}, "freq": 5,
+{ "hdr": "7E4", "rax": "7EC", "cmd": {"22": "339D"}, "freq": 5, "dbgfilter": { "to": 2016, "from": 2018 },
   "signals": [
     {"id": "ZOE_RAW_7E4_339D", "path": "Battery", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 7E4 22 339D", "description": "Captured to learn this reply's layout. Candidate: charging plug connected."}
   ]},
@@ -451,7 +451,7 @@
   "signals": [
     {"id": "ZOE_INV_T_PEB", "path": "Drivetrain", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Inverter temperature, power electronics"}
   ]},
-{ "hdr": "7E4", "rax": "7EC", "dbg": true, "cmd": {"22": "3451"}, "freq": 30,
+{ "hdr": "7E4", "rax": "7EC", "cmd": {"22": "3451"}, "freq": 30, "dbgfilter": { "to": 2016, "from": 2018 },
   "signals": [
     {"id": "ZOE_RAW_7E4_3451", "path": "Battery", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 7E4 22 3451", "description": "Captured to learn this reply's layout. Candidate: driving range."}
   ]},

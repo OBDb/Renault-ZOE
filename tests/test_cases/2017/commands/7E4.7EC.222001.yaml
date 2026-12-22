@@ -1,0 +1,11 @@
+command_id: 7E4.7EC.222001
+test_cases:
+- expected_values:
+    ZOE_RAW_7E4_2001: 48
+  response: 7EC0462200130
+- expected_values:
+    ZOE_RAW_7E4_2001: 49
+  response: 7EC0462200131
+- expected_values:
+    ZOE_RAW_7E4_2001: 50
+  response: 7EC0462200132
