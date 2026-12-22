@@ -75,6 +75,7 @@ supported_commands_by_ecu:
   - '792.225062'
   - '792.225064'
   "7E4":
+  - 7E4.7EC.222001:ZOE_RAW_7E4_2001
   - 7E4.7EC.222003
   - 7E4.7EC.222005
   - 7E4.7EC.22200B
@@ -84,7 +85,10 @@ supported_commands_by_ecu:
   - 7E4.7EC.222039
   - 7E4.7EC.223203:ZOE_HV_V_PEB
   - 7E4.7EC.223204:ZOE_HV_A_PEB
+  - 7E4.7EC.223206:ZOE_RAW_7E4_3206
+  - 7E4.7EC.22339D:ZOE_RAW_7E4_339D
   - 7E4.7EC.2233F6:ZOE_INV_T_PEB
+  - 7E4.7EC.223451:ZOE_RAW_7E4_3451
 unsupported_commands_by_ecu:
   "740":
   - 740.760.2106
