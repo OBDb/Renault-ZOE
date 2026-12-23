@@ -1,6 +1,9 @@
 command_id: 743.763.220202
 test_cases:
 - expected_values:
+    ZOE_E_OIL_CHANGE_FREQUENCY: 24794
+  response: 7630762020260DA00E9
+- expected_values:
     ZOE_E_OIL_CHANGE_FREQUENCY: 24827
   response: 7630762020260FB00E9
 - expected_values:
