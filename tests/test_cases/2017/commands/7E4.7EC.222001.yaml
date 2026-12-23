@@ -9,3 +9,12 @@ test_cases:
 - expected_values:
     ZOE_RAW_7E4_2001: 50
   response: 7EC0462200132
+- expected_values:
+    ZOE_RAW_7E4_2001: 51
+  response: 7EC0462200133
+- expected_values:
+    ZOE_RAW_7E4_2001: 52
+  response: 7EC0462200134
+- expected_values:
+    ZOE_RAW_7E4_2001: 53
+  response: 7EC0462200135
