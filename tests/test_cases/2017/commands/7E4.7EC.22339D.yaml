@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     ZOE_RAW_7E4_339D: 0
   response: 7EC0462339D00
+- expected_values:
+    ZOE_RAW_7E4_339D: 1
+  response: 7EC0462339D01
