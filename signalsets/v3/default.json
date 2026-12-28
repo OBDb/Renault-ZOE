@@ -1023,15 +1023,15 @@
   ]},
 { "hdr": "DADB", "rax": "DB", "cmd": {"22": "9243"}, "freq": 60, "dbgfilter": { "to": 2020, "from": 2022 },
   "signals": [
-    {"id": "ZOE_E_CHG", "path": "Battery", "fmt": { "len": 32, "max": 4294967.2949999999, "div": 1000, "unit": "kilowattHours" }, "name": "Energy charged, total"}
+    {"id": "ZOE_E_CHG", "path": "Battery", "fmt": { "len": 32, "max": 4294967.295, "div": 1000, "unit": "kilowattHours" }, "name": "Energy charged, total"}
   ]},
 { "hdr": "DADB", "rax": "DB", "cmd": {"22": "9245"}, "freq": 60, "dbgfilter": { "to": 2020, "from": 2022 },
   "signals": [
-    {"id": "ZOE_E_DISCHG", "path": "Battery", "fmt": { "len": 32, "max": 4294967.2949999999, "div": 1000, "unit": "kilowattHours" }, "name": "Energy discharged, total"}
+    {"id": "ZOE_E_DISCHG", "path": "Battery", "fmt": { "len": 32, "max": 4294967.295, "div": 1000, "unit": "kilowattHours" }, "name": "Energy discharged, total"}
   ]},
 { "hdr": "DADB", "rax": "DB", "cmd": {"22": "9247"}, "freq": 60, "dbgfilter": { "to": 2020, "from": 2022 },
   "signals": [
-    {"id": "ZOE_E_REGEN", "path": "Battery", "fmt": { "len": 32, "max": 4294967.2949999999, "div": 1000, "unit": "kilowattHours" }, "name": "Energy regenerated, total"}
+    {"id": "ZOE_E_REGEN", "path": "Battery", "fmt": { "len": 32, "max": 4294967.295, "div": 1000, "unit": "kilowattHours" }, "name": "Energy regenerated, total"}
   ]},
 { "hdr": "DADB", "rax": "DB", "cmd": {"22": "925D"}, "freq": 2, "dbgfilter": { "to": 2020, "from": 2022 },
   "signals": [
