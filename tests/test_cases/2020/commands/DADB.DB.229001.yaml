@@ -1,0 +1,11 @@
+command_id: DADB.DB.229001
+test_cases:
+- expected_values:
+    ZOE_SOC_9001: 96.64
+  response: 18DAF1DB0562900125C0
+- expected_values:
+    ZOE_SOC_9001: 96.65
+  response: 18DAF1DB0562900125C1
+- expected_values:
+    ZOE_SOC_9001: 96.66
+  response: 18DAF1DB0562900125C2

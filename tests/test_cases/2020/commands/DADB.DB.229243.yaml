@@ -1,0 +1,5 @@
+command_id: DADB.DB.229243
+test_cases:
+- expected_values:
+    ZOE_E_CHG: 7863.369
+  response: 18DAF1DB076292430077FC49

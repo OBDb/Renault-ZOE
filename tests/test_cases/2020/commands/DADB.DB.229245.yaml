@@ -1,0 +1,11 @@
+command_id: DADB.DB.229245
+test_cases:
+- expected_values:
+    ZOE_E_DISCHG: 10641.249
+  response: 18DAF1DB0762924500A25F61
+- expected_values:
+    ZOE_E_DISCHG: 10641.252
+  response: 18DAF1DB0762924500A25F64
+- expected_values:
+    ZOE_E_DISCHG: 10641.259
+  response: 18DAF1DB0762924500A25F6B

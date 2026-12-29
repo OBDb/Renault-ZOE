@@ -1,0 +1,5 @@
+command_id: DADB.DB.229247
+test_cases:
+- expected_values:
+    ZOE_E_REGEN: 3254.63
+  response: 18DAF1DB076292470031A966

@@ -1,0 +1,11 @@
+command_id: DADA.DA.222005
+test_cases:
+- expected_values:
+    ZOE_12V_V: 13.5
+  response: 18DAF1DA056220050546
+- expected_values:
+    ZOE_12V_V: 13.52
+  response: 18DAF1DA056220050548
+- expected_values:
+    ZOE_12V_V: 13.54
+  response: 18DAF1DA05622005054A

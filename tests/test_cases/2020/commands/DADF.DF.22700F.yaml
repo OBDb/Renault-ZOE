@@ -1,0 +1,8 @@
+command_id: DADF.DF.22700F
+test_cases:
+- expected_values:
+    ZOE_STATOR_T1: 16.86328
+  response: 18DAF1DF0662700F0071BA
+- expected_values:
+    ZOE_STATOR_T1: 16.9082
+  response: 18DAF1DF0662700F0071D1
