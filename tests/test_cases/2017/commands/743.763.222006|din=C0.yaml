@@ -10,6 +10,9 @@ test_cases:
     ZOE_BAT_V: 1280
   response: '763056220063200'
 - expected_values:
+    ZOE_BAT_V: 1340
+  response: '763056220063458'
+- expected_values:
     ZOE_BAT_V: 1355
   response: 7630562200634EE
 - expected_values:
