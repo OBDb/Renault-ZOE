@@ -1,0 +1,5 @@
+command_id: 74D.76D.226079
+test_cases:
+- expected_values:
+    ZOE_12V_A: 15
+  response: 76D056260790096

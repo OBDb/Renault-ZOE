@@ -1,0 +1,11 @@
+command_id: DADF.DF.227088
+test_cases:
+- expected_values:
+    ZOE_ROTOR_T: 11.77344
+  response: 18DAF1DF0562708819E3
+- expected_values:
+    ZOE_ROTOR_T: 11.875
+  response: 18DAF1DF0562708819F0
+- expected_values:
+    ZOE_ROTOR_T: 11.88281
+  response: 18DAF1DF0562708819F1

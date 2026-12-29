@@ -1,0 +1,8 @@
+command_id: 743.763.222006|din=C0
+test_cases:
+- expected_values:
+    ZOE_BAT_V: 13.3
+  response: '763056220060085'
+- expected_values:
+    ZOE_BAT_V: 13.4
+  response: '763056220060086'

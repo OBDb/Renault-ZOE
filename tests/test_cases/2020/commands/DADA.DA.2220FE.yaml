@@ -1,0 +1,14 @@
+command_id: DADA.DA.2220FE
+test_cases:
+- expected_values:
+    ZOE_HV_V_EVC: 393
+  response: 18DAF1DA056220FE0F5A
+- expected_values:
+    ZOE_HV_V_EVC: 393.1
+  response: 18DAF1DA056220FE0F5B
+- expected_values:
+    ZOE_HV_V_EVC: 393.2
+  response: 18DAF1DA056220FE0F5C
+- expected_values:
+    ZOE_HV_V_EVC: 393.3
+  response: 18DAF1DA056220FE0F5D

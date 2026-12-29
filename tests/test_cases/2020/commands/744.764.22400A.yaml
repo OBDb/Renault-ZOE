@@ -1,0 +1,8 @@
+command_id: 744.764.22400A
+test_cases:
+- expected_values:
+    ZOE_EVAP_T: 17.2
+  response: 7640562400A023C
+- expected_values:
+    ZOE_EVAP_T: 17.3
+  response: 7640562400A023D
