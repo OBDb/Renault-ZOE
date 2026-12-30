@@ -3,3 +3,15 @@ test_cases:
 - expected_values:
     ZOE_COMP_RPM: 0
   response: 764056243D80000
+- expected_values:
+    ZOE_COMP_RPM: 1491
+  response: 764056243D805D3
+- expected_values:
+    ZOE_COMP_RPM: 2158
+  response: 764056243D8086E
+- expected_values:
+    ZOE_COMP_RPM: 2290
+  response: 764056243D808F2
+- expected_values:
+    ZOE_COMP_RPM: 2516
+  response: 764056243D809D4

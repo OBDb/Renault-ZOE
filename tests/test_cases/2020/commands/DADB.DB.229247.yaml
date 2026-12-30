@@ -3,3 +3,12 @@ test_cases:
 - expected_values:
     ZOE_E_REGEN: 3254.63
   response: 18DAF1DB076292470031A966
+- expected_values:
+    ZOE_E_REGEN: 3254.732
+  response: 18DAF1DB076292470031A9CC
+- expected_values:
+    ZOE_E_REGEN: 3254.762
+  response: 18DAF1DB076292470031A9EA
+- expected_values:
+    ZOE_E_REGEN: 3254.826
+  response: 18DAF1DB076292470031AA2A

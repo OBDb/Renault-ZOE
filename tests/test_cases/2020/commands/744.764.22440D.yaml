@@ -1,5 +1,26 @@
 command_id: 744.764.22440D
 test_cases:
 - expected_values:
+    ZOE_COMP_SUC_T: 12.5
+  response: 7640562440D0055
+- expected_values:
+    ZOE_COMP_SUC_T: 13
+  response: 7640562440D0056
+- expected_values:
+    ZOE_COMP_SUC_T: 14
+  response: 7640562440D0058
+- expected_values:
+    ZOE_COMP_SUC_T: 15.5
+  response: 7640562440D005B
+- expected_values:
+    ZOE_COMP_SUC_T: 16.5
+  response: 7640562440D005D
+- expected_values:
+    ZOE_COMP_SUC_T: 17
+  response: 7640562440D005E
+- expected_values:
+    ZOE_COMP_SUC_T: 19
+  response: 7640562440D0062
+- expected_values:
     ZOE_COMP_SUC_T: 20
   response: 7640562440D0064

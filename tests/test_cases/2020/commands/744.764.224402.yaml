@@ -1,5 +1,8 @@
 command_id: 744.764.224402
 test_cases:
 - expected_values:
+    ZOE_COMP_MODE: HEAT_PUMP
+  response: '7640462440204'
+- expected_values:
     ZOE_COMP_MODE: IDLE
   response: '7640462440207'

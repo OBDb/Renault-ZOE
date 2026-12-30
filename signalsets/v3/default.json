@@ -248,35 +248,35 @@
   "signals": [
     {"id": "ZOE_RR_DOOR", "path": "Doors", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Rear right door open"}
   ]},
-{ "hdr": "745", "rax": "765", "cmd": {"22": "6300"}, "freq": 60, "dbgfilter": { "to": 2020, "from": 2022 },
+{ "hdr": "745", "rax": "765", "cmd": {"22": "6300"}, "freq": 60, "dbgfilter": { "to": 2019, "from": 2022 },
   "signals": [
     {"id": "ZOE_TP_FL", "path": "Tires", "fmt": { "len": 16, "max": 767.25, "mul": 3, "div": 4, "nullmax": 767.25, "unit": "kilopascal" }, "name": "Front left tire pressure", "suggestedMetric": "frontLeftTirePressure"}
   ]},
-{ "hdr": "745", "rax": "765", "cmd": {"22": "6301"}, "freq": 60, "dbgfilter": { "to": 2020, "from": 2022 },
+{ "hdr": "745", "rax": "765", "cmd": {"22": "6301"}, "freq": 60, "dbgfilter": { "to": 2019, "from": 2022 },
   "signals": [
     {"id": "ZOE_TP_FR", "path": "Tires", "fmt": { "len": 16, "max": 767.25, "mul": 3, "div": 4, "nullmax": 767.25, "unit": "kilopascal" }, "name": "Front right tire pressure", "suggestedMetric": "frontRightTirePressure"}
   ]},
-{ "hdr": "745", "rax": "765", "cmd": {"22": "6302"}, "freq": 60, "dbgfilter": { "to": 2020, "from": 2022 },
+{ "hdr": "745", "rax": "765", "cmd": {"22": "6302"}, "freq": 60, "dbgfilter": { "to": 2019, "from": 2022 },
   "signals": [
     {"id": "ZOE_TP_RL", "path": "Tires", "fmt": { "len": 16, "max": 767.25, "mul": 3, "div": 4, "nullmax": 767.25, "unit": "kilopascal" }, "name": "Rear left tire pressure", "suggestedMetric": "rearLeftTirePressure"}
   ]},
-{ "hdr": "745", "rax": "765", "cmd": {"22": "6303"}, "freq": 60, "dbgfilter": { "to": 2020, "from": 2022 },
+{ "hdr": "745", "rax": "765", "cmd": {"22": "6303"}, "freq": 60, "dbgfilter": { "to": 2019, "from": 2022 },
   "signals": [
     {"id": "ZOE_TP_RR", "path": "Tires", "fmt": { "len": 16, "max": 767.25, "mul": 3, "div": 4, "nullmax": 767.25, "unit": "kilopascal" }, "name": "Rear right tire pressure", "suggestedMetric": "rearRightTirePressure"}
   ]},
-{ "hdr": "745", "rax": "765", "cmd": {"22": "6310"}, "freq": 60, "dbgfilter": { "to": 2020, "from": 2022 },
+{ "hdr": "745", "rax": "765", "cmd": {"22": "6310"}, "freq": 60, "dbgfilter": { "to": 2019, "from": 2022 },
   "signals": [
     {"id": "ZOE_TT_FL", "path": "Tires", "fmt": { "len": 8, "max": 97, "min": -30, "add": -30, "nullmax": 97, "unit": "celsius" }, "name": "Front left tire temperature", "suggestedMetric": "frontLeftTireTemperature"}
   ]},
-{ "hdr": "745", "rax": "765", "cmd": {"22": "6311"}, "freq": 60, "dbgfilter": { "to": 2020, "from": 2022 },
+{ "hdr": "745", "rax": "765", "cmd": {"22": "6311"}, "freq": 60, "dbgfilter": { "to": 2019, "from": 2022 },
   "signals": [
     {"id": "ZOE_TT_FR", "path": "Tires", "fmt": { "len": 8, "max": 97, "min": -30, "add": -30, "nullmax": 97, "unit": "celsius" }, "name": "Front right tire temperature", "suggestedMetric": "frontRightTireTemperature"}
   ]},
-{ "hdr": "745", "rax": "765", "cmd": {"22": "6312"}, "freq": 60, "dbgfilter": { "to": 2020, "from": 2022 },
+{ "hdr": "745", "rax": "765", "cmd": {"22": "6312"}, "freq": 60, "dbgfilter": { "to": 2019, "from": 2022 },
   "signals": [
     {"id": "ZOE_TT_RL", "path": "Tires", "fmt": { "len": 8, "max": 97, "min": -30, "add": -30, "nullmax": 97, "unit": "celsius" }, "name": "Rear left tire temperature", "suggestedMetric": "rearLeftTireTemperature"}
   ]},
-{ "hdr": "745", "rax": "765", "cmd": {"22": "6313"}, "freq": 60, "dbgfilter": { "to": 2020, "from": 2022 },
+{ "hdr": "745", "rax": "765", "cmd": {"22": "6313"}, "freq": 60, "dbgfilter": { "to": 2019, "from": 2022 },
   "signals": [
     {"id": "ZOE_TT_RR", "path": "Tires", "fmt": { "len": 8, "max": 97, "min": -30, "add": -30, "nullmax": 97, "unit": "celsius" }, "name": "Rear right tire temperature", "suggestedMetric": "rearRightTireTemperature"}
   ]},

@@ -3,3 +3,18 @@ test_cases:
 - expected_values:
     ZOE_COMP_PWR: 0
   response: '764056244360000'
+- expected_values:
+    ZOE_COMP_PWR: 200
+  response: '764056244360320'
+- expected_values:
+    ZOE_COMP_PWR: 320.25
+  response: '764056244360501'
+- expected_values:
+    ZOE_COMP_PWR: 720.5
+  response: 764056244360B42
+- expected_values:
+    ZOE_COMP_PWR: 920.75
+  response: '764056244360E63'
+- expected_values:
+    ZOE_COMP_PWR: 1121
+  response: '764056244361184'

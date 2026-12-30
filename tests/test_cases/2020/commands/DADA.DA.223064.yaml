@@ -3,3 +3,27 @@ test_cases:
 - expected_values:
     ZOE_MOTOR_RPM: 0
   response: 18DAF1DA056230640000
+- expected_values:
+    ZOE_MOTOR_RPM: 330
+  response: 18DAF1DA05623064014A
+- expected_values:
+    ZOE_MOTOR_RPM: 1250
+  response: 18DAF1DA0562306404E2
+- expected_values:
+    ZOE_MOTOR_RPM: 1440
+  response: 18DAF1DA0562306405A0
+- expected_values:
+    ZOE_MOTOR_RPM: 1900
+  response: 18DAF1DA05623064076C
+- expected_values:
+    ZOE_MOTOR_RPM: 1970
+  response: 18DAF1DA0562306407B2
+- expected_values:
+    ZOE_MOTOR_RPM: 2250
+  response: 18DAF1DA0562306408CA
+- expected_values:
+    ZOE_MOTOR_RPM: 2660
+  response: 18DAF1DA056230640A64
+- expected_values:
+    ZOE_MOTOR_RPM: 4810
+  response: 18DAF1DA0562306412CA

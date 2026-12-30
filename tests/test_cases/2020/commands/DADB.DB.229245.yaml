@@ -9,3 +9,15 @@ test_cases:
 - expected_values:
     ZOE_E_DISCHG: 10641.259
   response: 18DAF1DB0762924500A25F6B
+- expected_values:
+    ZOE_E_DISCHG: 10641.328
+  response: 18DAF1DB0762924500A25FB0
+- expected_values:
+    ZOE_E_DISCHG: 10641.472
+  response: 18DAF1DB0762924500A26040
+- expected_values:
+    ZOE_E_DISCHG: 10641.701
+  response: 18DAF1DB0762924500A26125
+- expected_values:
+    ZOE_E_DISCHG: 10641.797
+  response: 18DAF1DB0762924500A26185

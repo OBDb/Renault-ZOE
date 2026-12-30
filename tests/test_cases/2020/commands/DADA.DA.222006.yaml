@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     ZOE_ODO: 53066
   response: 18DAF1DA0662200600CF4A
+- expected_values:
+    ZOE_ODO: 53067
+  response: 18DAF1DA0662200600CF4B
+- expected_values:
+    ZOE_ODO: 53068
+  response: 18DAF1DA0662200600CF4C

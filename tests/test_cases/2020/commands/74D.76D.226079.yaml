@@ -3,3 +3,27 @@ test_cases:
 - expected_values:
     ZOE_12V_A: 15
   response: 76D056260790096
+- expected_values:
+    ZOE_12V_A: 44
+  response: 76D0562607901B8
+- expected_values:
+    ZOE_12V_A: 45
+  response: 76D0562607901C2
+- expected_values:
+    ZOE_12V_A: 54
+  response: 76D05626079021C
+- expected_values:
+    ZOE_12V_A: 58
+  response: 76D056260790244
+- expected_values:
+    ZOE_12V_A: 60
+  response: 76D056260790258
+- expected_values:
+    ZOE_12V_A: 72
+  response: 76D0562607902D0
+- expected_values:
+    ZOE_12V_A: 101
+  response: 76D0562607903F2
+- expected_values:
+    ZOE_12V_A: 119
+  response: 76D0562607904A6

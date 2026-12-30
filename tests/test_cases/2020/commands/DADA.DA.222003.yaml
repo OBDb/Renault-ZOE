@@ -3,3 +3,27 @@ test_cases:
 - expected_values:
     ZOE_VSS: 0
   response: 18DAF1DA056220030000
+- expected_values:
+    ZOE_VSS: 12.05
+  response: 18DAF1DA0562200304B5
+- expected_values:
+    ZOE_VSS: 16.94
+  response: 18DAF1DA05622003069E
+- expected_values:
+    ZOE_VSS: 30.95
+  response: 18DAF1DA056220030C17
+- expected_values:
+    ZOE_VSS: 34.81
+  response: 18DAF1DA056220030D99
+- expected_values:
+    ZOE_VSS: 42.75
+  response: 18DAF1DA0562200310B3
+- expected_values:
+    ZOE_VSS: 47.24
+  response: 18DAF1DA056220031274
+- expected_values:
+    ZOE_VSS: 49.33
+  response: 18DAF1DA056220031345
+- expected_values:
+    ZOE_VSS: 59.49
+  response: 18DAF1DA05622003173D

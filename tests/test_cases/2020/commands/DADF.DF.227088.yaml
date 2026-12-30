@@ -4,8 +4,11 @@ test_cases:
     ZOE_ROTOR_T: 11.77344
   response: 18DAF1DF0562708819E3
 - expected_values:
-    ZOE_ROTOR_T: 11.875
-  response: 18DAF1DF0562708819F0
-- expected_values:
     ZOE_ROTOR_T: 11.88281
   response: 18DAF1DF0562708819F1
+- expected_values:
+    ZOE_ROTOR_T: 16.19531
+  response: 18DAF1DF056270881C19
+- expected_values:
+    ZOE_ROTOR_T: 18.5625
+  response: 18DAF1DF056270881D48
