@@ -1,8 +1,11 @@
 command_id: DADA.DA.2221CC
 test_cases:
 - expected_values:
-    ZOE_HV_A_EVC: -0.75
-  response: 18DAF1DA056221CC07CD
+    ZOE_HV_A_EVC: -150.25
+  response: 18DAF1DA056221CC0577
 - expected_values:
-    ZOE_HV_A_EVC: -0.5
-  response: 18DAF1DA056221CC07CE
+    ZOE_HV_A_EVC: 7.75
+  response: 18DAF1DA056221CC07EF
+- expected_values:
+    ZOE_HV_A_EVC: 28
+  response: 18DAF1DA056221CC0840

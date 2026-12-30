@@ -1,5 +1,14 @@
 command_id: 745.765.226310
 test_cases:
 - expected_values:
+    ZOE_TT_FL: 9
+  response: '7650462631027'
+- expected_values:
+    ZOE_TT_FL: 10
+  response: '7650462631028'
+- expected_values:
+    ZOE_TT_FL: 11
+  response: '7650462631029'
+- expected_values:
     ZOE_TT_FL: null
   response: 765046263107F

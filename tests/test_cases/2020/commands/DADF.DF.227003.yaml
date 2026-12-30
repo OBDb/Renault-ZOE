@@ -4,5 +4,29 @@ test_cases:
     ZOE_ROTOR_A1: 0.01172
   response: 18DAF1DF05627003000C
 - expected_values:
+    ZOE_ROTOR_A1: 0.01758
+  response: 18DAF1DF056270030012
+- expected_values:
     ZOE_ROTOR_A1: 0.02344
   response: 18DAF1DF056270030018
+- expected_values:
+    ZOE_ROTOR_A1: 0.78125
+  response: 18DAF1DF056270030320
+- expected_values:
+    ZOE_ROTOR_A1: 2.56152
+  response: 18DAF1DF056270030A3F
+- expected_values:
+    ZOE_ROTOR_A1: 2.80273
+  response: 18DAF1DF056270030B36
+- expected_values:
+    ZOE_ROTOR_A1: 2.95508
+  response: 18DAF1DF056270030BD2
+- expected_values:
+    ZOE_ROTOR_A1: 3.33105
+  response: 18DAF1DF056270030D53
+- expected_values:
+    ZOE_ROTOR_A1: 5.32324
+  response: 18DAF1DF05627003154B
+- expected_values:
+    ZOE_ROTOR_A1: 9.35352
+  response: 18DAF1DF05627003256A

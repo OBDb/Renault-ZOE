@@ -1,6 +1,18 @@
 command_id: DADB.DB.2291C8
 test_cases:
 - expected_values:
+    ZOE_HV_E_AVAIL: 41.89
+  response: 18DAF1DB066291C800A3A2
+- expected_values:
+    ZOE_HV_E_AVAIL: 41.9
+  response: 18DAF1DB066291C800A3AC
+- expected_values:
+    ZOE_HV_E_AVAIL: 42.08
+  response: 18DAF1DB066291C800A460
+- expected_values:
+    ZOE_HV_E_AVAIL: 42.15
+  response: 18DAF1DB066291C800A4A6
+- expected_values:
     ZOE_HV_E_AVAIL: 42.51
   response: 18DAF1DB066291C800A60E
 - expected_values:

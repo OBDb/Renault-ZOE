@@ -1,8 +1,32 @@
 command_id: DADF.DF.22700F
 test_cases:
 - expected_values:
+    ZOE_STATOR_T1: 12.08398
+  response: 18DAF1DF0662700F00682B
+- expected_values:
+    ZOE_STATOR_T1: 12.13477
+  response: 18DAF1DF0662700F006845
+- expected_values:
+    ZOE_STATOR_T1: 12.86523
+  response: 18DAF1DF0662700F0069BB
+- expected_values:
+    ZOE_STATOR_T1: 14.53125
+  response: 18DAF1DF0662700F006D10
+- expected_values:
+    ZOE_STATOR_T1: 15.95508
+  response: 18DAF1DF0662700F006FE9
+- expected_values:
+    ZOE_STATOR_T1: 16.68164
+  response: 18DAF1DF0662700F00715D
+- expected_values:
     ZOE_STATOR_T1: 16.86328
   response: 18DAF1DF0662700F0071BA
 - expected_values:
     ZOE_STATOR_T1: 16.9082
   response: 18DAF1DF0662700F0071D1
+- expected_values:
+    ZOE_STATOR_T1: 17.13672
+  response: 18DAF1DF0662700F007246
+- expected_values:
+    ZOE_STATOR_T1: 18.13672
+  response: 18DAF1DF0662700F007446

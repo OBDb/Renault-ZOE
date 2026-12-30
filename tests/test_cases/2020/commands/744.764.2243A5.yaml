@@ -3,3 +3,27 @@ test_cases:
 - expected_values:
     ZOE_COND_T_SET: 30
   response: 764056243A58C00
+- expected_values:
+    ZOE_COND_T_SET: 33.80664
+  response: 764056243A5939D
+- expected_values:
+    ZOE_COND_T_SET: 33.84961
+  response: 764056243A593B3
+- expected_values:
+    ZOE_COND_T_SET: 45.05859
+  response: 764056243A5AA1E
+- expected_values:
+    ZOE_COND_T_SET: 54.87305
+  response: 764056243A5BDBF
+- expected_values:
+    ZOE_COND_T_SET: 55.47461
+  response: 764056243A5BEF3
+- expected_values:
+    ZOE_COND_T_SET: 65.74805
+  response: 764056243A5D37F
+- expected_values:
+    ZOE_COND_T_SET: 78.59766
+  response: 764056243A5ED32
+- expected_values:
+    ZOE_COND_T_SET: 78.64062
+  response: 764056243A5ED48

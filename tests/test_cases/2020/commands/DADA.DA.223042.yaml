@@ -1,11 +1,8 @@
 command_id: DADA.DA.223042
 test_cases:
 - expected_values:
-    ZOE_HV_A_3042: -14418.25
-  response: 18DAF1DA056230420F5B
+    ZOE_HV_A_3042: -14451.25
+  response: 18DAF1DA056230420F19
 - expected_values:
-    ZOE_HV_A_3042: -14417.75
-  response: 18DAF1DA056230420F5C
-- expected_values:
-    ZOE_HV_A_3042: -14417.25
-  response: 18DAF1DA056230420F5D
+    ZOE_HV_A_3042: -14415.25
+  response: 18DAF1DA056230420F61

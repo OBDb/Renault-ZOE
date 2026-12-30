@@ -1,5 +1,11 @@
 command_id: DADB.DB.229138
 test_cases:
 - expected_values:
+    ZOE_PACK_T8: 10
+  response: 18DAF1DB056291380320
+- expected_values:
+    ZOE_PACK_T8: 10.4375
+  response: 18DAF1DB056291380327
+- expected_values:
     ZOE_PACK_T8: 12
   response: 18DAF1DB056291380340

@@ -1,6 +1,24 @@
 command_id: DADF.DF.222004
 test_cases:
 - expected_values:
+    ZOE_INV_HV_V: 372.78125
+  response: 18DAF1DF056220042E99
+- expected_values:
+    ZOE_INV_HV_V: 387.78125
+  response: 18DAF1DF056220043079
+- expected_values:
+    ZOE_INV_HV_V: 388.03125
+  response: 18DAF1DF056220043081
+- expected_values:
+    ZOE_INV_HV_V: 390.5625
+  response: 18DAF1DF0562200430D2
+- expected_values:
+    ZOE_INV_HV_V: 391.0625
+  response: 18DAF1DF0562200430E2
+- expected_values:
+    ZOE_INV_HV_V: 392.4375
+  response: 18DAF1DF05622004310E
+- expected_values:
     ZOE_INV_HV_V: 393.34375
   response: 18DAF1DF05622004312B
 - expected_values:
@@ -9,3 +27,6 @@ test_cases:
 - expected_values:
     ZOE_INV_HV_V: 393.59375
   response: 18DAF1DF056220043133
+- expected_values:
+    ZOE_INV_HV_V: 394.46875
+  response: 18DAF1DF05622004314F

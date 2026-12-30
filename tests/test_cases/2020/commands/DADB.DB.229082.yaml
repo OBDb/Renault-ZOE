@@ -9,3 +9,12 @@ test_cases:
 - expected_values:
     ZOE_CELL_V95: 4.10254
   response: 18DAF1DB056290821069
+- expected_values:
+    ZOE_CELL_V95: 4.10645
+  response: 18DAF1DB05629082106D
+- expected_values:
+    ZOE_CELL_V95: 4.10742
+  response: 18DAF1DB05629082106E
+- expected_values:
+    ZOE_CELL_V95: 4.12402
+  response: 18DAF1DB05629082107F

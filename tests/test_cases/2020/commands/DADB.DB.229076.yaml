@@ -1,8 +1,20 @@
 command_id: DADB.DB.229076
 test_cases:
 - expected_values:
+    ZOE_CELL_V84: 4.09668
+  response: 18DAF1DB056290761063
+- expected_values:
     ZOE_CELL_V84: 4.09766
   response: 18DAF1DB056290761064
 - expected_values:
     ZOE_CELL_V84: 4.09863
   response: 18DAF1DB056290761065
+- expected_values:
+    ZOE_CELL_V84: 4.10156
+  response: 18DAF1DB056290761068
+- expected_values:
+    ZOE_CELL_V84: 4.10449
+  response: 18DAF1DB05629076106B
+- expected_values:
+    ZOE_CELL_V84: 4.10742
+  response: 18DAF1DB05629076106E
