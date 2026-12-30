@@ -91,6 +91,7 @@ supported_commands_by_ecu:
   - 7E4.7EC.22339D:ZOE_RAW_7E4_339D
   - 7E4.7EC.2233DE
   - 7E4.7EC.2233F6:ZOE_INV_T_PEB
+  - 7E4.7EC.223422
   - 7E4.7EC.223451:ZOE_RAW_7E4_3451
 unsupported_commands_by_ecu:
   "740":
