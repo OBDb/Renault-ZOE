@@ -4,11 +4,11 @@ test_cases:
     ZOE_HV_A: 182.3125
   response: 18DAF1DB0562925D68B6
 - expected_values:
+    ZOE_HV_A: 51.78125
+  response: 18DAF1DB0562925D7907
+- expected_values:
     ZOE_HV_A: 36.21875
   response: 18DAF1DB0562925D7AF9
-- expected_values:
-    ZOE_HV_A: -28.4375
-  response: 18DAF1DB0562925D830E
 - expected_values:
     ZOE_HV_A: -39.3125
   response: 18DAF1DB0562925D846A

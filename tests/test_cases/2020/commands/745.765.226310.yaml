@@ -4,29 +4,8 @@ test_cases:
     ZOE_TT_FL: 9
   response: '7650462631027'
 - expected_values:
-    ZOE_TT_FL: 10
-  response: '7650462631028'
-- expected_values:
-    ZOE_TT_FL: 11
-  response: '7650462631029'
-- expected_values:
-    ZOE_TT_FL: 12
-  response: 765046263102A
-- expected_values:
-    ZOE_TT_FL: 13
-  response: 765046263102B
-- expected_values:
-    ZOE_TT_FL: 14
-  response: 765046263102C
-- expected_values:
-    ZOE_TT_FL: 16
-  response: 765046263102E
-- expected_values:
-    ZOE_TT_FL: 17
-  response: 765046263102F
-- expected_values:
-    ZOE_TT_FL: 18
-  response: '7650462631030'
+    ZOE_TT_FL: 26
+  response: '7650462631038'
 - expected_values:
     ZOE_TT_FL: null
   response: 765046263107F

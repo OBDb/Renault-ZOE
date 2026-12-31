@@ -1,11 +1,11 @@
 command_id: DADB.DB.229002
 test_cases:
 - expected_values:
-    ZOE_SOC: 86.4
-  response: 18DAF1DB0562900221C0
+    ZOE_SOC: 70.37
+  response: 18DAF1DB056290021B7D
 - expected_values:
-    ZOE_SOC: 86.87
-  response: 18DAF1DB0562900221EF
+    ZOE_SOC: 71.66
+  response: 18DAF1DB056290021BFE
 - expected_values:
     ZOE_SOC: 87.07
   response: 18DAF1DB056290022203
