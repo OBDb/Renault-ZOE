@@ -4,8 +4,8 @@ test_cases:
     ZOE_VSS: 0
   response: 18DAF1DA056220030000
 - expected_values:
-    ZOE_VSS: 22.93
-  response: 18DAF1DA0562200308F5
+    ZOE_VSS: 35.76
+  response: 18DAF1DA056220030DF8
 - expected_values:
     ZOE_VSS: 59.49
   response: 18DAF1DA05622003173D
