@@ -10,6 +10,9 @@ test_cases:
     ZOE_TP_FL: 252.75
   response: '765056263000151'
 - expected_values:
+    ZOE_TP_FL: 254.25
+  response: '765056263000153'
+- expected_values:
     ZOE_TP_FL: 255.75
   response: '765056263000155'
 - expected_values:
