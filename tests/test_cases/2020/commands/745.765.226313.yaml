@@ -7,5 +7,11 @@ test_cases:
     ZOE_TT_RR: 11
   response: '7650462631329'
 - expected_values:
+    ZOE_TT_RR: 12
+  response: 765046263132A
+- expected_values:
+    ZOE_TT_RR: 13
+  response: 765046263132B
+- expected_values:
     ZOE_TT_RR: null
   response: 765046263137F
